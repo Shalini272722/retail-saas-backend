@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Retail.Api.props" />
-</Project>
